@@ -1,0 +1,30 @@
+Data Analyst
+Kestrel Logistics - Pune, India
+
+About us
+Kestrel Logistics is a fictional organisation used in synthetic demonstration data. We work in the healthcare sector.
+
+What you'll do
+- Document metric definitions and data sources
+- Investigate unexpected changes in key metrics
+- Answer recurring and ad-hoc business questions with data
+- Own a set of KPI reports used by regional managers
+
+Requirements
+- 4+ years of professional experience in data analysis
+- Bachelor's degree in Statistics, Mathematics or a related field
+- Working knowledge of SQL and Excel
+- Excellent communication skills
+- Hands-on experience with Power BI
+- Solid grounding in statistics
+- Experience working with business stakeholders
+- Experience with data wrangling and data visualization
+- Proficiency in dashboards
+
+Nice to have
+- Proficiency in Pandas
+- Experience with BigQuery and DAX
+- Proficiency in Tableau
+
+What we offer
+- Flexible working, learning budget and a supportive team

@@ -1,0 +1,410 @@
+{
+  "generated_at": "2026-11-24 05:34",
+  "reference_date": "2026-11-01",
+  "resume_extraction": {
+    "skills": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 175,
+      "fp": 0,
+      "fn": 0
+    },
+    "most_common_false_positives": [],
+    "most_common_false_negatives": [],
+    "years_mae": 0.0,
+    "years_exact_within_0_1": 14,
+    "education_accuracy": 1.0,
+    "n_resumes": 14,
+    "per_resume": [
+      {
+        "file": "R01_data_scientist_mid.txt",
+        "skills_expected": 15,
+        "skills_found": 15,
+        "missed": [],
+        "extra": [],
+        "years_expected": 4.0,
+        "years_found": 4.0,
+        "education_ok": true
+      },
+      {
+        "file": "R02_data_scientist_junior.txt",
+        "skills_expected": 8,
+        "skills_found": 8,
+        "missed": [],
+        "extra": [],
+        "years_expected": 1.8,
+        "years_found": 1.8,
+        "education_ok": true
+      },
+      {
+        "file": "R03_data_analyst_mid.txt",
+        "skills_expected": 14,
+        "skills_found": 14,
+        "missed": [],
+        "extra": [],
+        "years_expected": 4.0,
+        "years_found": 4.0,
+        "education_ok": true
+      },
+      {
+        "file": "R04_data_analyst_mid.txt",
+        "skills_expected": 14,
+        "skills_found": 14,
+        "missed": [],
+        "extra": [],
+        "years_expected": 4.0,
+        "years_found": 4.0,
+        "education_ok": true
+      },
+      {
+        "file": "R05_ml_engineer_senior.txt",
+        "skills_expected": 15,
+        "skills_found": 15,
+        "missed": [],
+        "extra": [],
+        "years_expected": 7.3,
+        "years_found": 7.3,
+        "education_ok": true
+      },
+      {
+        "file": "R06_data_engineer_mid.txt",
+        "skills_expected": 13,
+        "skills_found": 13,
+        "missed": [],
+        "extra": [],
+        "years_expected": 4.0,
+        "years_found": 4.0,
+        "education_ok": true
+      },
+      {
+        "file": "R07_backend_developer_mid.txt",
+        "skills_expected": 14,
+        "skills_found": 14,
+        "missed": [],
+        "extra": [],
+        "years_expected": 4.0,
+        "years_found": 4.0,
+        "education_ok": true
+      },
+      {
+        "file": "R08_nlp_engineer_mid.txt",
+        "skills_expected": 13,
+        "skills_found": 13,
+        "missed": [],
+        "extra": [],
+        "years_expected": 4.0,
+        "years_found": 4.0,
+        "education_ok": true
+      },
+      {
+        "file": "R09_bi_developer_senior.txt",
+        "skills_expected": 11,
+        "skills_found": 11,
+        "missed": [],
+        "extra": [],
+        "years_expected": 7.3,
+        "years_found": 7.3,
+        "education_ok": true
+      },
+      {
+        "file": "R10_mlops_engineer_mid.txt",
+        "skills_expected": 14,
+        "skills_found": 14,
+        "missed": [],
+        "extra": [],
+        "years_expected": 4.0,
+        "years_found": 4.0,
+        "education_ok": true
+      },
+      {
+        "file": "R11_backend_developer_senior.txt",
+        "skills_expected": 13,
+        "skills_found": 13,
+        "missed": [],
+        "extra": [],
+        "years_expected": 7.3,
+        "years_found": 7.3,
+        "education_ok": true
+      },
+      {
+        "file": "R12_data_scientist_fresher.txt",
+        "skills_expected": 7,
+        "skills_found": 7,
+        "missed": [],
+        "extra": [],
+        "years_expected": 0.5,
+        "years_found": 0.5,
+        "education_ok": true
+      },
+      {
+        "file": "R13_data_scientist_senior.txt",
+        "skills_expected": 14,
+        "skills_found": 14,
+        "missed": [],
+        "extra": [],
+        "years_expected": 7.3,
+        "years_found": 7.3,
+        "education_ok": true
+      },
+      {
+        "file": "R14_data_analyst_junior.txt",
+        "skills_expected": 10,
+        "skills_found": 10,
+        "missed": [],
+        "extra": [],
+        "years_expected": 1.8,
+        "years_found": 1.8,
+        "education_ok": true
+      }
+    ],
+    "format_consistency": [
+      {
+        "file": "R01_data_scientist_mid.docx",
+        "same_skills_as_txt": true,
+        "differences": []
+      },
+      {
+        "file": "R01_data_scientist_mid.pdf",
+        "same_skills_as_txt": true,
+        "differences": []
+      },
+      {
+        "file": "R03_data_analyst_mid.docx",
+        "same_skills_as_txt": true,
+        "differences": []
+      },
+      {
+        "file": "R06_data_engineer_mid.pdf",
+        "same_skills_as_txt": true,
+        "differences": []
+      }
+    ]
+  },
+  "jd_extraction": {
+    "skills": {
+      "precision": 0.969,
+      "recall": 1.0,
+      "f1": 0.984,
+      "tp": 186,
+      "fp": 6,
+      "fn": 0
+    },
+    "importance_accuracy": 1.0,
+    "most_common_false_positives": [
+      [
+        "Machine Learning",
+        4
+      ],
+      [
+        "Data Analysis",
+        1
+      ],
+      [
+        "MLOps",
+        1
+      ]
+    ],
+    "most_common_false_negatives": [],
+    "min_years_accuracy": 1.0,
+    "education_accuracy": 1.0,
+    "n_job_descriptions": 16
+  },
+  "matching": [
+    {
+      "backend": "tfidf",
+      "backend_label": "TF-IDF cosine similarity (lexical)",
+      "ranking": {
+        "full_score": {
+          "top1_accuracy": 1.0,
+          "mrr": 1.0
+        },
+        "skills_only": {
+          "top1_accuracy": 1.0,
+          "mrr": 1.0
+        },
+        "text_only": {
+          "top1_accuracy": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "mean_score_target_role": 78.8,
+      "mean_score_other_roles": 37.6,
+      "raw_similarity_target_role_percentiles": {
+        "5": 0.084,
+        "25": 0.097,
+        "50": 0.118,
+        "75": 0.144,
+        "95": 0.176
+      },
+      "raw_similarity_other_roles_percentiles": {
+        "5": 0.017,
+        "25": 0.028,
+        "50": 0.04,
+        "75": 0.053,
+        "95": 0.069
+      },
+      "configured_bounds": [
+        0.02,
+        0.2
+      ],
+      "per_resume": [
+        {
+          "file": "R01_data_scientist_mid.txt",
+          "target_role": "data_scientist",
+          "full_score_top_role": "data_scientist",
+          "full_score_rank_of_target": 1,
+          "skills_only_top_role": "data_scientist",
+          "skills_only_rank_of_target": 1,
+          "text_only_top_role": "data_scientist",
+          "text_only_rank_of_target": 1,
+          "best_full_score": 87.2
+        },
+        {
+          "file": "R02_data_scientist_junior.txt",
+          "target_role": "data_scientist",
+          "full_score_top_role": "data_scientist",
+          "full_score_rank_of_target": 1,
+          "skills_only_top_role": "data_scientist",
+          "skills_only_rank_of_target": 1,
+          "text_only_top_role": "data_scientist",
+          "text_only_rank_of_target": 1,
+          "best_full_score": 57.7
+        },
+        {
+          "file": "R03_data_analyst_mid.txt",
+          "target_role": "data_analyst",
+          "full_score_top_role": "data_analyst",
+          "full_score_rank_of_target": 1,
+          "skills_only_top_role": "data_analyst",
+          "skills_only_rank_of_target": 1,
+          "text_only_top_role": "data_analyst",
+          "text_only_rank_of_target": 1,
+          "best_full_score": 91.6
+        },
+        {
+          "file": "R04_data_analyst_mid.txt",
+          "target_role": "data_analyst",
+          "full_score_top_role": "data_analyst",
+          "full_score_rank_of_target": 1,
+          "skills_only_top_role": "data_analyst",
+          "skills_only_rank_of_target": 1,
+          "text_only_top_role": "data_analyst",
+          "text_only_rank_of_target": 1,
+          "best_full_score": 88.4
+        },
+        {
+          "file": "R05_ml_engineer_senior.txt",
+          "target_role": "ml_engineer",
+          "full_score_top_role": "ml_engineer",
+          "full_score_rank_of_target": 1,
+          "skills_only_top_role": "ml_engineer",
+          "skills_only_rank_of_target": 1,
+          "text_only_top_role": "ml_engineer",
+          "text_only_rank_of_target": 1,
+          "best_full_score": 93.5
+        },
+        {
+          "file": "R06_data_engineer_mid.txt",
+          "target_role": "data_engineer",
+          "full_score_top_role": "data_engineer",
+          "full_score_rank_of_target": 1,
+          "skills_only_top_role": "data_engineer",
+          "skills_only_rank_of_target": 1,
+          "text_only_top_role": "data_engineer",
+          "text_only_rank_of_target": 1,
+          "best_full_score": 76.6
+        },
+        {
+          "file": "R07_backend_developer_mid.txt",
+          "target_role": "backend_developer",
+          "full_score_top_role": "backend_developer",
+          "full_score_rank_of_target": 1,
+          "skills_only_top_role": "backend_developer",
+          "skills_only_rank_of_target": 1,
+          "text_only_top_role": "backend_developer",
+          "text_only_rank_of_target": 1,
+          "best_full_score": 78.7
+        },
+        {
+          "file": "R08_nlp_engineer_mid.txt",
+          "target_role": "nlp_engineer",
+          "full_score_top_role": "nlp_engineer",
+          "full_score_rank_of_target": 1,
+          "skills_only_top_role": "nlp_engineer",
+          "skills_only_rank_of_target": 1,
+          "text_only_top_role": "nlp_engineer",
+          "text_only_rank_of_target": 1,
+          "best_full_score": 93.6
+        },
+        {
+          "file": "R09_bi_developer_senior.txt",
+          "target_role": "bi_developer",
+          "full_score_top_role": "bi_developer",
+          "full_score_rank_of_target": 1,
+          "skills_only_top_role": "bi_developer",
+          "skills_only_rank_of_target": 1,
+          "text_only_top_role": "bi_developer",
+          "text_only_rank_of_target": 1,
+          "best_full_score": 93.4
+        },
+        {
+          "file": "R10_mlops_engineer_mid.txt",
+          "target_role": "mlops_engineer",
+          "full_score_top_role": "mlops_engineer",
+          "full_score_rank_of_target": 1,
+          "skills_only_top_role": "mlops_engineer",
+          "skills_only_rank_of_target": 1,
+          "text_only_top_role": "mlops_engineer",
+          "text_only_rank_of_target": 1,
+          "best_full_score": 86.4
+        },
+        {
+          "file": "R11_backend_developer_senior.txt",
+          "target_role": "backend_developer",
+          "full_score_top_role": "backend_developer",
+          "full_score_rank_of_target": 1,
+          "skills_only_top_role": "backend_developer",
+          "skills_only_rank_of_target": 1,
+          "text_only_top_role": "backend_developer",
+          "text_only_rank_of_target": 1,
+          "best_full_score": 92.1
+        },
+        {
+          "file": "R12_data_scientist_fresher.txt",
+          "target_role": "data_scientist",
+          "full_score_top_role": "data_scientist",
+          "full_score_rank_of_target": 1,
+          "skills_only_top_role": "data_scientist",
+          "skills_only_rank_of_target": 1,
+          "text_only_top_role": "data_scientist",
+          "text_only_rank_of_target": 1,
+          "best_full_score": 56.9
+        },
+        {
+          "file": "R13_data_scientist_senior.txt",
+          "target_role": "data_scientist",
+          "full_score_top_role": "data_scientist",
+          "full_score_rank_of_target": 1,
+          "skills_only_top_role": "data_scientist",
+          "skills_only_rank_of_target": 1,
+          "text_only_top_role": "data_scientist",
+          "text_only_rank_of_target": 1,
+          "best_full_score": 76.2
+        },
+        {
+          "file": "R14_data_analyst_junior.txt",
+          "target_role": "data_analyst",
+          "full_score_top_role": "data_analyst",
+          "full_score_rank_of_target": 1,
+          "skills_only_top_role": "data_analyst",
+          "skills_only_rank_of_target": 1,
+          "text_only_top_role": "data_analyst",
+          "text_only_rank_of_target": 1,
+          "best_full_score": 69.1
+        }
+      ]
+    }
+  ],
+  "embedding_status": "not available in the evaluation environment (OSError); only the TF-IDF backend was evaluated. Run scripts/download_embedding_model.py and re-run this script to include it."
+}

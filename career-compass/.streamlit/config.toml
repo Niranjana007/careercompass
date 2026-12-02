@@ -1,0 +1,40 @@
+[browser]
+# Privacy: do not send usage statistics.
+gatherUsageStats = false
+
+[client]
+# Hide Streamlit's developer menu items (including the 'Deploy' button).
+toolbarMode = "minimal"
+
+[server]
+maxUploadSize = 5
+
+# --------------------------------------------------------------------------
+# "Compass" theme: deep navy blue + needle red.
+#   Navy   #0B2545   Blue  #1D5FA8   Light blue #A9C4E6
+#   Red    #D62839   Background #F6F9FD
+# --------------------------------------------------------------------------
+[theme]
+base = "light"
+primaryColor = "#D62839"
+backgroundColor = "#F6F9FD"
+secondaryBackgroundColor = "#E6EEF8"
+textColor = "#0B2545"
+linkColor = "#1D5FA8"
+borderColor = "#C9D7EA"
+dataframeHeaderBackgroundColor = "#DCE7F5"
+blueColor = "#1D5FA8"
+redColor = "#D62839"
+baseRadius = "0.6rem"
+headingFontWeights = [800, 700, 700, 600, 600, 600]
+showSidebarBorder = false
+chartCategoricalColors = ["#1D5FA8", "#D62839", "#0B2545", "#5B8BD0", "#F28C8C", "#7A93B5", "#9E1B32", "#A9C4E6"]
+
+[theme.sidebar]
+backgroundColor = "#0B2545"
+secondaryBackgroundColor = "#13315C"
+textColor = "#E8EEF7"
+primaryColor = "#FF5A64"
+linkColor = "#9CC3FF"
+borderColor = "#2A4A78"
+codeBackgroundColor = "#13315C"

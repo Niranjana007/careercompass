@@ -1,0 +1,27 @@
+MLOps Engineer
+Bluefen Health - Remote
+
+About us
+Bluefen Health is a fictional organisation used in synthetic demonstration data. We work in the retail sector.
+
+What you'll do
+- Define standards for model packaging, versioning and rollback
+- Improve observability of production models
+- Automate infrastructure and release processes
+- Build and run the platform our ML teams use to train and serve models
+
+Requirements
+- 4+ years of professional experience in ML platform engineering
+- Bachelor's degree in Software Engineering, Computer Science or a related field
+- Working knowledge of Kubernetes and Terraform
+- Practical experience using Linux
+- Practical experience using Docker
+- Working knowledge of model monitoring and AWS
+- Hands-on experience with Python
+
+Nice to have
+- Working knowledge of GitHub Actions and Bash
+- Proficiency in MLflow
+
+What we offer
+- Flexible working, learning budget and a supportive team

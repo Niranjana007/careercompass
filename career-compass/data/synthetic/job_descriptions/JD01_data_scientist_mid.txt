@@ -1,0 +1,28 @@
+Data Scientist
+Brightkiln Software - Bengaluru, India
+
+About us
+Brightkiln Software is a fictional organisation used in synthetic demonstration data. We work in the logistics sector.
+
+What you'll do
+- Design experiments and analyse their results with appropriate rigour
+- Monitor the performance of models after release
+- Translate business questions into well-defined analytical problems
+- Build and validate predictive models that support product and business decisions
+
+Requirements
+- 4+ years of professional experience in data science
+- Bachelor's degree in Data Science, Computer Science or a related field
+- Working knowledge of scikit-learn and Pandas
+- Working knowledge of SQL and machine learning
+- Practical experience using Python
+- Solid grounding in statistics
+- Proficiency in hypothesis testing
+
+Nice to have
+- Hands-on experience with PyTorch
+- Proficiency in deep learning
+- Practical experience using model explainability
+
+What we offer
+- Flexible working, learning budget and a supportive team

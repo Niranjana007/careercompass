@@ -1,0 +1,4 @@
+# Optional: semantic (embedding-based) similarity. Large download (PyTorch).
+# After installing, fetch the model once with: python scripts/download_embedding_model.py
+-r requirements.txt
+sentence-transformers>=3.0

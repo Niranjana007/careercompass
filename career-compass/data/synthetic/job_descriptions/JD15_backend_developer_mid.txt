@@ -1,0 +1,29 @@
+Backend Developer (Python)
+Pinemark Travel - Hyderabad, India
+
+About us
+Pinemark Travel is a fictional organisation used in synthetic demonstration data. We work in the fintech sector.
+
+What you'll do
+- Improve performance and reliability of existing services
+- Design and build services behind our customer-facing applications
+- Write well-tested, maintainable code and review that of others
+- Contribute to technical design discussions
+
+Requirements
+- 3+ years of professional experience in backend development
+- Bachelor's degree in Computer Engineering, Software Engineering or a related field
+- Good understanding of object-oriented programming
+- Hands-on experience with Docker
+- Ability to reason about system design trade-offs
+- Experience with Python and REST APIs
+- Experience with Postgres and pytest
+- Practical experience using FastAPI
+
+Nice to have
+- Experience with GraphQL and AWS
+- Hands-on experience with Linux
+- Working knowledge of Kubernetes and Redis
+
+What we offer
+- Flexible working, learning budget and a supportive team

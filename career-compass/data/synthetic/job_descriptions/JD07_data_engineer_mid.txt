@@ -1,0 +1,29 @@
+Data Engineer
+Pinemark Travel - Dublin, Ireland
+
+About us
+Pinemark Travel is a fictional organisation used in synthetic demonstration data. We work in the insurance sector.
+
+What you'll do
+- Design, build and operate batch and incremental pipelines
+- Partner with analysts and scientists on data needs
+- Model data for analytics and machine-learning use cases
+- Improve reliability, cost and observability of the data platform
+
+Requirements
+- 4+ years of professional experience in data engineering
+- Bachelor's degree in Information Technology, Computer Science or a related field
+- Practical experience using Python
+- Experience with data modeling and Spark
+- Hands-on experience with data warehousing
+- Experience with SQL and ETL pipelines
+- Proficiency in Airflow
+- Proficiency in Git
+
+Nice to have
+- Practical experience using Docker
+- Proficiency in Snowflake
+- Experience with data quality checks and Scala
+
+What we offer
+- Flexible working, learning budget and a supportive team

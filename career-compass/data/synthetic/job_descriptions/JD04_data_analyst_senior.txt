@@ -1,0 +1,28 @@
+Senior Data Analyst
+Fernhollow Media - Singapore
+
+About us
+Fernhollow Media is a fictional organisation used in synthetic demonstration data. We work in the healthcare sector.
+
+What you'll do
+- Investigate unexpected changes in key metrics
+- Document metric definitions and data sources
+- Own a set of KPI reports used by regional managers
+- Answer recurring and ad-hoc business questions with data
+
+Requirements
+- 6+ years of professional experience in data analysis
+- Bachelor's degree in Economics, Statistics or a related field
+- Proficiency in Microsoft Excel
+- Working knowledge of Power BI and data analysis
+- Hands-on experience with data visualization
+- Experience working with business stakeholders
+- Excellent communication skills
+- Practical experience using SQL
+
+Nice to have
+- Hands-on experience with Python
+- Experience with Looker and Pandas
+
+What we offer
+- Flexible working, learning budget and a supportive team

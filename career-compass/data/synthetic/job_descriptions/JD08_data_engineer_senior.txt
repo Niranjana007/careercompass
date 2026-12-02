@@ -1,0 +1,30 @@
+Senior Data Engineer
+Brightkiln Software - Chennai, India
+
+About us
+Brightkiln Software is a fictional organisation used in synthetic demonstration data. We work in the healthcare sector.
+
+What you'll do
+- Model data for analytics and machine-learning use cases
+- Partner with analysts and scientists on data needs
+- Design, build and operate batch and incremental pipelines
+- Improve reliability, cost and observability of the data platform
+
+Requirements
+- 5+ years of professional experience in data engineering
+- Bachelor's degree in Software Engineering, Computer Science or a related field
+- Proficiency in Python
+- Experience with ETL and data modeling
+- Proficiency in Git
+- Hands-on experience with Apache Spark
+- Practical experience using SQL
+- Experience with AWS and data warehousing
+
+Nice to have
+- Proficiency in dbt
+- Hands-on experience with Scala
+- Proficiency in Terraform
+- Working knowledge of Docker and Databricks
+
+What we offer
+- Flexible working, learning budget and a supportive team

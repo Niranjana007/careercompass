@@ -1,0 +1,32 @@
+Amara Fischer
+Toronto, Canada | amara.fischer@example.com | +1 555 0115 750
+
+SUMMARY
+Backend Developer (Python) with 7.3 years of experience in the e-commerce sector.
+
+EXPERIENCE
+Senior Backend Developer (Python) | Marrowgate Retail | Jan 2024 - Present
+- Used Docker together with Postgres to replace a fragile spreadsheet process in the retail business.
+- Combined pytest with system design to automate a recurring logistics reporting task.
+
+Senior Backend Developer (Python) | Aldercrest Labs | Jun 2021 - Dec 2023
+- Combined REST APIs with Git to support a e-commerce pricing review.
+- Introduced Django into the team workflow to replace a fragile spreadsheet process in the telecom business.
+
+Senior Backend Developer (Python) | Bluefen Health | Jun 2019 - Jun 2021
+- Applied AWS and Python to improve the accuracy of monthly telecom planning figures.
+- Applied CI/CD to improve the accuracy of monthly fintech planning figures.
+
+PROJECTS
+E-Commerce insights prototype
+- Built using Linux, OOP, FastAPI.
+
+EDUCATION
+B.Sc. in Software Engineering, University of Larchmont, 2018
+
+SKILLS
+Technical: Python, RESTful services, FastAPI, Django
+Tools and platforms: system design, Git, OOP, Docker, pytest, Postgres, CI/CD, AWS, Linux
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

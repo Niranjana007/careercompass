@@ -1,0 +1,30 @@
+Leila Fischer
+Singapore | leila.fischer@example.com | +1 555 0142 153
+
+SUMMARY
+MLOps Engineer with 4 years of experience in the e-commerce sector.
+
+EXPERIENCE
+MLOps Engineer | Fernhollow Media | Sep 2024 - Present
+- Used Kubeflow together with Bash to improve the accuracy of monthly logistics planning figures.
+- Combined Terraform with Docker to support a telecom pricing review.
+- Worked hands-on with Prometheus to improve the accuracy of monthly fintech planning figures.
+
+MLOps Engineer | Aldercrest Labs | Oct 2022 - Aug 2024
+- Used CI/CD together with Linux to shorten turnaround time for ad-hoc requests from the retail team.
+- Used model monitoring together with AWS to shorten turnaround time for ad-hoc requests from the logistics team.
+- Introduced k8s into the team workflow to support a logistics pricing review.
+
+PROJECTS
+E-Commerce insights prototype
+- Built using Python, GitHub Actions, MLOps, Git.
+
+EDUCATION
+B.E. in Software Engineering, University of Larchmont, 2021
+
+SKILLS
+Technical: Python
+Tools and platforms: Docker, Kubernetes, AWS, MLOps, CI/CD, model monitoring, Linux, Terraform, Git, Kubeflow, GitHub Actions, Bash, Prometheus
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

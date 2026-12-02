@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 56" width="250" height="56">
+  <g transform="translate(2 2) scale(0.8125)">
+    <circle cx="32" cy="32" r="30" fill="#13315C" stroke="#D62839" stroke-width="3"/>
+    <circle cx="32" cy="32" r="23.5" fill="none" stroke="#5B8BD0" stroke-width="1.2" stroke-dasharray="2 3"/>
+    <g transform="rotate(28 32 32)">
+      <polygon points="32,10 37.5,32 26.5,32" fill="#FF4655"/>
+      <polygon points="32,54 37.5,32 26.5,32" fill="#FFFFFF"/>
+    </g>
+    <circle cx="32" cy="32" r="3.6" fill="#13315C" stroke="#FFFFFF" stroke-width="1.6"/>
+  </g>
+  <text x="62" y="26" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#FFFFFF">Career</text>
+  <text x="62" y="47" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#FF5A64">Compass</text>
+</svg>

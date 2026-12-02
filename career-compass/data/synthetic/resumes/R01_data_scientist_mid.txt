@@ -1,0 +1,28 @@
+Lucas Raman
+Toronto, Canada | lucas.raman@example.com | +1 555 0145 285
+
+SUMMARY
+Data Scientist with 4 years of experience in the telecom sector.
+
+EXPERIENCE
+Data Scientist | Kestrel Logistics | Sep 2024 - Present
+- Used feature engineering together with XGBoost to shorten turnaround time for ad-hoc requests from the e-commerce team.
+- Applied hypothesis testing and Spark to replace a fragile spreadsheet process in the logistics business.
+- Worked hands-on with sklearn to replace a fragile spreadsheet process in the telecom business.
+
+Data Scientist | Fernhollow Media | Sep 2022 - Jul 2024
+- Applied SQL and Machine Learning to improve the accuracy of monthly telecom planning figures.
+- Used model evaluation together with Docker to support a logistics pricing review.
+- Applied Pandas to shorten turnaround time for ad-hoc requests from the retail team.
+
+PROJECTS
+Telecom insights prototype
+- Built using data visualisation, statistical analysis, PyTorch, Git, Python.
+
+EDUCATION
+Master of Science in Statistics, Eastvale College of Engineering, 2021
+B.E. in Computer Science, Westbrook Institute of Technology, 2019
+
+SKILLS
+Technical: Python, feature engineering, model evaluation, sklearn, Pandas, hypothesis testing, statistics, machine learning, XGBoost, PyTorch
+Tools and platforms: SQL, data visualization, Git, Spark, Docker

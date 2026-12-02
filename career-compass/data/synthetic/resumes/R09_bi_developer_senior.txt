@@ -1,0 +1,29 @@
+Rohan Lindqvist
+Toronto, Canada | rohan.lindqvist@example.com | +1 555 0181 794
+
+SUMMARY
+BI Developer with 7.3 years of experience in the insurance sector.
+
+EXPERIENCE
+Senior BI Developer | Marrowgate Retail | Jan 2024 - Present
+- Used data warehousing together with Excel to replace a fragile spreadsheet process in the healthcare business.
+- Introduced DAX into the team workflow to support a insurance pricing review.
+
+Senior BI Developer | Bluefen Health | Jun 2021 - Dec 2023
+- Used SQL Server together with Python to deliver a logistics customer-segmentation study.
+- Introduced data modeling into the team workflow to make an internal healthcare tool faster and easier to maintain.
+
+Senior BI Developer | Cobaltway Analytics | May 2019 - May 2021
+- Combined Stakeholder Management with data storytelling to replace a fragile spreadsheet process in the energy business.
+- Applied Power BI to support a insurance pricing review.
+
+PROJECTS
+Insurance insights prototype
+- Built using KPI dashboards, SQL.
+
+EDUCATION
+B.Sc. in Information Systems, University of Larchmont, 2018
+
+SKILLS
+Technical: Stakeholder Management, Python
+Tools and platforms: SQL, Power BI, Excel, dimensional modelling, DAX, data warehousing, dashboards, data storytelling, SQL Server

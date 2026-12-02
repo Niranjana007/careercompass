@@ -1,0 +1,29 @@
+Lucas Lindqvist
+Berlin, Germany | lucas.lindqvist@example.com | +1 555 0139 523
+
+SUMMARY
+Data Engineer with 4 years of experience in the telecom sector.
+
+EXPERIENCE
+Data Engineer | Orrin Telecom | Sep 2024 - Present
+- Used AWS together with Git to shorten turnaround time for ad-hoc requests from the logistics team.
+- Used Terraform together with Docker to replace a fragile spreadsheet process in the insurance business.
+- Applied Python to improve the accuracy of monthly logistics planning figures.
+
+Data Engineer | Orrin Telecom | Sep 2022 - Jul 2024
+- Applied CI/CD and Databricks to improve the accuracy of monthly e-commerce planning figures.
+- Used data warehousing together with ETL to replace a fragile spreadsheet process in the logistics business.
+
+PROJECTS
+Telecom insights prototype
+- Built using Airflow, Spark, SQL, dimensional modelling.
+
+EDUCATION
+B.E. in Computer Science, Northmere University, 2021
+
+SKILLS
+Technical: Python
+Tools and platforms: SQL, ETL, Airflow, data warehousing, Spark, Git, AWS, dimensional modelling, CI/CD, Terraform, Databricks, Docker
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

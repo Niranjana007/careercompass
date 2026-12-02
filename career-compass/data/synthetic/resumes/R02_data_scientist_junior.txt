@@ -1,0 +1,25 @@
+Amara Sharma
+London, UK | amara.sharma@example.com | +1 555 0110 389
+
+SUMMARY
+Data Scientist with 1.8 years of experience in the telecom sector.
+
+EXPERIENCE
+Junior Data Scientist | Bluefen Health | Nov 2025 - Present
+- Used PyTorch together with sklearn to shorten turnaround time for ad-hoc requests from the telecom team.
+- Applied feature engineering to shorten turnaround time for ad-hoc requests from the e-commerce team.
+
+Junior Data Scientist | Brightkiln Software | Jan 2025 - Nov 2025
+- Used data visualization together with Spark to shorten turnaround time for ad-hoc requests from the fintech team.
+- Introduced Communication into the team workflow to replace a fragile spreadsheet process in the telecom business.
+
+PROJECTS
+Telecom insights prototype
+- Built using SQL, Python.
+
+EDUCATION
+B.Sc. in Data Science, University of Larchmont, 2024
+
+SKILLS
+Technical: Python, scikit-learn, Communication, feature engineering, PyTorch
+Tools and platforms: SQL, data visualization, Spark

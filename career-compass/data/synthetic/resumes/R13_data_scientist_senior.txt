@@ -1,0 +1,30 @@
+Ananya Alvarez
+London, UK | ananya.alvarez@example.com | +1 555 0181 220
+
+SUMMARY
+Data Scientist with 7.3 years of experience in the insurance sector.
+
+EXPERIENCE
+Senior Data Scientist | Pinemark Travel | Jan 2024 - Present
+- Combined Machine Learning with hypothesis testing to shorten turnaround time for ad-hoc requests from the fintech team.
+- Applied statistics and Git to automate a recurring logistics reporting task.
+
+Senior Data Scientist | Bluefen Health | Jul 2021 - Jan 2024
+- Applied Pandas and feature engineering to replace a fragile spreadsheet process in the telecom business.
+- Combined Docker with sklearn to replace a fragile spreadsheet process in the logistics business.
+
+Senior Data Scientist | Bluefen Health | May 2019 - May 2021
+- Used time series analysis together with Python to replace a fragile spreadsheet process in the healthcare business.
+- Applied cross-validation to automate a recurring healthcare reporting task.
+
+PROJECTS
+Insurance insights prototype
+- Built using Apache Spark, SQL, data visualisation.
+
+EDUCATION
+M.Sc. in Data Science, Northmere University, 2018
+B.Sc. in Computer Science, Rivergate University, 2016
+
+SKILLS
+Technical: Python, cross-validation, hypothesis testing, feature engineering, machine learning, statistics, Pandas, scikit-learn, time-series forecasting
+Tools and platforms: SQL, data visualisation, Docker, Git, Apache Spark

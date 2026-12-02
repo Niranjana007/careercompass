@@ -1,0 +1,29 @@
+Senior Data Scientist
+Marrowgate Retail - Berlin, Germany
+
+About us
+Marrowgate Retail is a fictional organisation used in synthetic demonstration data. We work in the healthcare sector.
+
+What you'll do
+- Translate business questions into well-defined analytical problems
+- Monitor the performance of models after release
+- Build and validate predictive models that support product and business decisions
+- Design experiments and analyse their results with appropriate rigour
+
+Requirements
+- 7+ years of professional experience in data science
+- Bachelor's degree in Data Science, Mathematics or a related field
+- Hands-on experience with SQL
+- Practical experience using Python
+- Working knowledge of Machine Learning and Pandas
+- Practical experience using hypothesis testing
+- Excellent communication skills
+- Solid grounding in statistics
+
+Nice to have
+- Proficiency in Git
+- Hands-on experience with model explainability
+- Experience with neural networks and A/B testing
+
+What we offer
+- Flexible working, learning budget and a supportive team

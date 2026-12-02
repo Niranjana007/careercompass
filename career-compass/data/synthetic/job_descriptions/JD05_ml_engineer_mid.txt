@@ -1,0 +1,27 @@
+Machine Learning Engineer
+Quillon Finance - Chennai, India
+
+About us
+Quillon Finance is a fictional organisation used in synthetic demonstration data. We work in the logistics sector.
+
+What you'll do
+- Take models from prototype to reliable production services
+- Work with data scientists to improve model quality and latency
+- Build training and inference pipelines with automated tests
+- Own the monitoring and on-call rotation for ML services
+
+Requirements
+- 4+ years of professional experience in machine learning engineering
+- Bachelor's degree in Software Engineering, Artificial Intelligence or a related field
+- Working knowledge of PyTorch and REST APIs
+- Working knowledge of MLOps and Git
+- Working knowledge of Python and machine learning
+- Hands-on experience with model serving
+
+Nice to have
+- Hands-on experience with CI/CD
+- Working knowledge of Apache Spark and TensorFlow
+- Experience with MLflow and FastAPI
+
+What we offer
+- Flexible working, learning budget and a supportive team

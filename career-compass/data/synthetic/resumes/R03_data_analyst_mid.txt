@@ -1,0 +1,27 @@
+Tomasz Lindqvist
+Hyderabad, India | tomasz.lindqvist@example.com | +1 555 0165 200
+
+SUMMARY
+Data Analyst with 4 years of experience in the telecom sector.
+
+EXPERIENCE
+Data Analyst | Bluefen Health | Sep 2024 - Present
+- Applied DAX and SQL to replace a fragile spreadsheet process in the insurance business.
+- Used Communication together with BigQuery to make an internal retail tool faster and easier to maintain.
+- Applied Pandas to shorten turnaround time for ad-hoc requests from the healthcare team.
+
+Data Analyst | Brightkiln Software | Oct 2022 - Aug 2024
+- Applied Looker and Power BI to replace a fragile spreadsheet process in the healthcare business.
+- Combined data cleaning with Stakeholder Management to deliver a energy customer-segmentation study.
+- Applied data analysis to deliver a healthcare customer-segmentation study.
+
+PROJECTS
+Telecom insights prototype
+- Built using data visualisation, statistical analysis, Microsoft Excel, dashboards.
+
+EDUCATION
+Bachelor of Technology in Mathematics, Northmere University, 2021
+
+SKILLS
+Technical: Stakeholder Management, data cleaning, Communication, statistical analysis, data analysis, Pandas
+Tools and platforms: SQL, Microsoft Excel, data visualisation, dashboards, Power BI, BigQuery, Looker, DAX

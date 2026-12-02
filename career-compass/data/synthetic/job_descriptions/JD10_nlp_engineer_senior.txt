@@ -1,0 +1,28 @@
+Senior NLP Engineer
+Aldercrest Labs - Remote
+
+About us
+Aldercrest Labs is a fictional organisation used in synthetic demonstration data. We work in the logistics sector.
+
+What you'll do
+- Ship models to production together with the platform team
+- Evaluate and adapt pretrained language models for our domain
+- Build language-understanding features for our document products
+- Create evaluation datasets and quality metrics for text models
+
+Requirements
+- 7+ years of professional experience in natural language processing
+- Master's degree in Computer Science, Computational Linguistics or a related field
+- Experience with Python and NLP
+- Practical experience using BERT
+- Working knowledge of text classification and sentence embeddings
+- Hands-on experience with PyTorch
+- Hands-on experience with Machine Learning
+- Working knowledge of Hugging Face and LLMs
+
+Nice to have
+- Experience with spaCy and LangChain
+- Practical experience using retrieval-augmented generation (RAG)
+
+What we offer
+- Flexible working, learning budget and a supportive team

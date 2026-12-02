@@ -1,0 +1,27 @@
+Kofi Petrova
+Bengaluru, India | kofi.petrova@example.com | +1 555 0130 872
+
+SUMMARY
+Backend Developer (Python) with 4 years of experience in the logistics sector.
+
+EXPERIENCE
+Backend Developer (Python) | Marrowgate Retail | Sep 2024 - Present
+- Used Git together with SQL to shorten turnaround time for ad-hoc requests from the energy team.
+- Combined Airflow with Python to support a fintech pricing review.
+- Worked hands-on with RESTful services to shorten turnaround time for ad-hoc requests from the logistics team.
+
+Backend Developer (Python) | Fernhollow Media | Nov 2022 - Sep 2024
+- Applied unit testing and Docker to replace a fragile spreadsheet process in the insurance business.
+- Applied Linux and dimensional modelling to deliver a retail customer-segmentation study.
+- Worked hands-on with microservices to automate a recurring healthcare reporting task.
+
+PROJECTS
+Logistics insights prototype
+- Built using system design, Redis, FastAPI, Postgres.
+
+EDUCATION
+Bachelor of Technology in Computer Engineering, University of Larchmont, 2021
+
+SKILLS
+Technical: Python, RESTful services, FastAPI, microservices
+Tools and platforms: Docker, system design, PostgreSQL, pytest, Git, Redis, Linux, SQL, dimensional modelling, Airflow

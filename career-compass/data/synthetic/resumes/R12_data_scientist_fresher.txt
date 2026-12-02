@@ -1,0 +1,21 @@
+Ishita Alvarez
+London, UK | ishita.alvarez@example.com | +1 555 0120 435
+
+SUMMARY
+Recent graduate looking for an entry-level Data Scientist position.
+
+EXPERIENCE
+Intern Data Scientist | Saltmarsh Insurance | May 2026 - Present
+- Applied feature engineering and SQL to deliver a energy customer-segmentation study.
+- Combined Machine Learning with Spark to shorten turnaround time for ad-hoc requests from the retail team.
+
+PROJECTS
+Insurance insights prototype
+- Built using Python, Communication, hypothesis testing.
+
+EDUCATION
+Bachelor of Technology in Data Science, Northmere University, 2026
+
+SKILLS
+Technical: Python, Communication, feature engineering, hypothesis testing, machine learning
+Tools and platforms: SQL, Apache Spark

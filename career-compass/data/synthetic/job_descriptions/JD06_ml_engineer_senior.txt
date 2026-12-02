@@ -1,0 +1,27 @@
+Senior Machine Learning Engineer
+Quillon Finance - Berlin, Germany
+
+About us
+Quillon Finance is a fictional organisation used in synthetic demonstration data. We work in the retail sector.
+
+What you'll do
+- Take models from prototype to reliable production services
+- Work with data scientists to improve model quality and latency
+- Build training and inference pipelines with automated tests
+- Own the monitoring and on-call rotation for ML services
+
+Requirements
+- 6+ years of professional experience in machine learning engineering
+- Bachelor's degree in Computer Science, Artificial Intelligence or a related field
+- Working knowledge of pytest and MLOps
+- Practical experience using PyTorch
+- Experience with Python and machine learning
+- Experience with Git and REST APIs
+
+Nice to have
+- Hands-on experience with Apache Spark
+- Proficiency in MLflow
+- Working knowledge of model monitoring and AWS
+
+What we offer
+- Flexible working, learning budget and a supportive team

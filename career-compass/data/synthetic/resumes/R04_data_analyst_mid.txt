@@ -1,0 +1,27 @@
+Hiro Alvarez
+Pune, India | hiro.alvarez@example.com | +1 555 0184 473
+
+SUMMARY
+Data Analyst with 4 years of experience in the logistics sector.
+
+EXPERIENCE
+Data Analyst | Marrowgate Retail | Sep 2024 - Present
+- Applied Power BI and Python to support a energy pricing review.
+- Combined Pandas with data analysis to make an internal e-commerce tool faster and easier to maintain.
+- Worked hands-on with DAX to support a telecom pricing review.
+
+Data Analyst | Kestrel Logistics | Nov 2022 - Sep 2024
+- Applied model evaluation and Looker to shorten turnaround time for ad-hoc requests from the logistics team.
+- Applied KPI dashboards and statistics to make an internal e-commerce tool faster and easier to maintain.
+- Worked hands-on with Stakeholder Management to support a logistics pricing review.
+
+PROJECTS
+Logistics insights prototype
+- Built using Microsoft Excel, SQL, data visualisation, Communication.
+
+EDUCATION
+Bachelor of Technology in Economics, Westbrook Institute of Technology, 2021
+
+SKILLS
+Technical: Communication, statistics, data analysis, Stakeholder Management, Python, cross-validation, Pandas
+Tools and platforms: SQL, Excel, dashboards, data visualisation, Power BI, DAX, Looker

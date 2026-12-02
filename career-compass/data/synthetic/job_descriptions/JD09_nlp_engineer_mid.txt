@@ -1,0 +1,28 @@
+NLP Engineer
+Fernhollow Media - Berlin, Germany
+
+About us
+Fernhollow Media is a fictional organisation used in synthetic demonstration data. We work in the energy sector.
+
+What you'll do
+- Build language-understanding features for our document products
+- Create evaluation datasets and quality metrics for text models
+- Evaluate and adapt pretrained language models for our domain
+- Ship models to production together with the platform team
+
+Requirements
+- 3+ years of professional experience in natural language processing
+- Master's degree in Artificial Intelligence, Computer Science or a related field
+- Hands-on experience with Python
+- Working knowledge of Hugging Face and LLMs
+- Practical experience using natural language processing
+- Working knowledge of PyTorch and sentence embeddings
+- Hands-on experience with BERT
+- Experience with Machine Learning and text classification
+
+Nice to have
+- Experience with LoRA and retrieval-augmented generation (RAG)
+- Practical experience using named entity recognition
+
+What we offer
+- Flexible working, learning budget and a supportive team

@@ -1,0 +1,27 @@
+Senior MLOps Engineer
+Saltmarsh Insurance - Remote
+
+About us
+Saltmarsh Insurance is a fictional organisation used in synthetic demonstration data. We work in the energy sector.
+
+What you'll do
+- Define standards for model packaging, versioning and rollback
+- Build and run the platform our ML teams use to train and serve models
+- Automate infrastructure and release processes
+- Improve observability of production models
+
+Requirements
+- 7+ years of professional experience in ML platform engineering
+- Bachelor's degree in Computer Science, Software Engineering or a related field
+- Experience with AWS and MLOps
+- Experience with Python and Docker
+- Working knowledge of Terraform and model monitoring
+- Practical experience using Linux
+- Working knowledge of Kubernetes and Git
+
+Nice to have
+- Working knowledge of Bash and Kubeflow
+- Working knowledge of MLflow and Prometheus
+
+What we offer
+- Flexible working, learning budget and a supportive team

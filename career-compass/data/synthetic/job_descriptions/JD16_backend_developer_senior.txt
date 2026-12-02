@@ -1,0 +1,29 @@
+Senior Backend Developer (Python)
+Marrowgate Retail - Remote
+
+About us
+Marrowgate Retail is a fictional organisation used in synthetic demonstration data. We work in the logistics sector.
+
+What you'll do
+- Write well-tested, maintainable code and review that of others
+- Improve performance and reliability of existing services
+- Design and build services behind our customer-facing applications
+- Contribute to technical design discussions
+
+Requirements
+- 5+ years of professional experience in backend development
+- Bachelor's degree in Computer Engineering, Computer Science or a related field
+- Working knowledge of pytest and Docker
+- Good understanding of object-oriented programming
+- Experience with REST APIs and FastAPI
+- Hands-on experience with Python
+- Ability to reason about system design trade-offs
+- Working knowledge of Git and PostgreSQL
+
+Nice to have
+- Experience with CI/CD and GraphQL
+- Hands-on experience with Linux
+- Hands-on experience with AWS
+
+What we offer
+- Flexible working, learning budget and a supportive team

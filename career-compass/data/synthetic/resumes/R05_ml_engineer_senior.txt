@@ -1,0 +1,30 @@
+Ananya Novak
+Singapore | ananya.novak@example.com | +1 555 0134 225
+
+SUMMARY
+Machine Learning Engineer with 7.3 years of experience in the logistics sector.
+
+EXPERIENCE
+Senior Machine Learning Engineer | Cobaltway Analytics | Jan 2024 - Present
+- Applied SQL and machine learning to automate a recurring retail reporting task.
+- Applied MLOps and AWS to automate a recurring fintech reporting task.
+
+Senior Machine Learning Engineer | Quillon Finance | Jun 2021 - Dec 2023
+- Combined REST APIs with FastAPI to support a healthcare pricing review.
+- Applied Spark and unit testing to make an internal healthcare tool faster and easier to maintain.
+
+Senior Machine Learning Engineer | Kestrel Logistics | Jun 2019 - Jun 2021
+- Applied Git and CI/CD to replace a fragile spreadsheet process in the retail business.
+- Combined model serving with PyTorch to make an internal fintech tool faster and easier to maintain.
+
+PROJECTS
+Logistics insights prototype
+- Built using Python, Docker, TensorFlow.
+
+EDUCATION
+Master of Science in Computer Science, Northmere University, 2018
+B.Sc. in Computer Science, Eastvale College of Engineering, 2016
+
+SKILLS
+Technical: Python, Machine Learning, REST APIs, PyTorch, TensorFlow, FastAPI
+Tools and platforms: MLOps, model serving, Git, unit testing, SQL, Docker, AWS, Apache Spark, CI/CD

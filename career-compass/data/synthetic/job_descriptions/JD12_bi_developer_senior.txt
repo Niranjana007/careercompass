@@ -1,0 +1,28 @@
+Senior BI Developer
+Saltmarsh Insurance - London, UK
+
+About us
+Saltmarsh Insurance is a fictional organisation used in synthetic demonstration data. We work in the energy sector.
+
+What you'll do
+- Optimise report performance and refresh schedules
+- Develop and maintain the company's reporting layer
+- Gather reporting requirements from finance and operations
+- Train business users on self-service reporting
+
+Requirements
+- 6+ years of professional experience in business intelligence
+- Bachelor's degree in Information Systems, Computer Science or a related field
+- Working knowledge of SQL and Power BI
+- Experience with DAX and data modeling
+- Hands-on experience with KPI dashboards
+- Hands-on experience with Excel
+- Experience working with business stakeholders
+
+Nice to have
+- Hands-on experience with SQL Server
+- Ability to turn analysis into clear data storytelling
+- Practical experience using ETL pipelines
+
+What we offer
+- Flexible working, learning budget and a supportive team

@@ -1,0 +1,25 @@
+Amara Okafor
+Hyderabad, India | amara.okafor@example.com | +1 555 0188 646
+
+SUMMARY
+Data Analyst with 1.8 years of experience in the healthcare sector.
+
+EXPERIENCE
+Junior Data Analyst | Brightkiln Software | Nov 2025 - Present
+- Applied A/B testing and data analysis to deliver a healthcare customer-segmentation study.
+- Applied Communication and KPI dashboards to make an internal retail tool faster and easier to maintain.
+
+Junior Data Analyst | Cobaltway Analytics | Jan 2025 - Nov 2025
+- Combined Excel with Looker to automate a recurring energy reporting task.
+- Introduced data visualisation into the team workflow to replace a fragile spreadsheet process in the insurance business.
+
+PROJECTS
+Healthcare insights prototype
+- Built using SQL, Tableau, Stakeholder Management.
+
+EDUCATION
+Bachelor of Technology in Business Analytics, Westbrook Institute of Technology, 2024
+
+SKILLS
+Technical: data analysis, Stakeholder Management, Communication, A/B testing
+Tools and platforms: SQL, Microsoft Excel, dashboards, data visualisation, Tableau, Looker

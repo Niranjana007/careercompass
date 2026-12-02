@@ -1,0 +1,30 @@
+Amara Petrova
+Chennai, India | amara.petrova@example.com | +1 555 0177 622
+
+SUMMARY
+NLP Engineer with 4 years of experience in the e-commerce sector.
+
+EXPERIENCE
+NLP Engineer | Tidewell Energy | Sep 2024 - Present
+- Applied large language models and AWS to replace a fragile spreadsheet process in the healthcare business.
+- Applied spaCy and Python to support a fintech pricing review.
+- Worked hands-on with RAG to automate a recurring telecom reporting task.
+
+NLP Engineer | Cobaltway Analytics | Oct 2022 - Aug 2024
+- Combined natural language processing with transformer models to deliver a e-commerce customer-segmentation study.
+- Used LangChain together with Machine Learning to shorten turnaround time for ad-hoc requests from the logistics team.
+
+PROJECTS
+E-Commerce insights prototype
+- Built using Hugging Face, PyTorch, text classification, sentence embeddings.
+
+EDUCATION
+Master of Science in Computational Linguistics, Eastvale College of Engineering, 2021
+B.Sc. in Computer Science, Rivergate University, 2019
+
+SKILLS
+Technical: Python, NLP, PyTorch, Machine Learning, text classification, transformer models, LLMs, Hugging Face, text embeddings, LangChain, spaCy, retrieval-augmented generation (RAG)
+Tools and platforms: AWS
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

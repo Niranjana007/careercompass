@@ -1,0 +1,28 @@
+BI Developer
+Quillon Finance - Chennai, India
+
+About us
+Quillon Finance is a fictional organisation used in synthetic demonstration data. We work in the logistics sector.
+
+What you'll do
+- Train business users on self-service reporting
+- Gather reporting requirements from finance and operations
+- Optimise report performance and refresh schedules
+- Develop and maintain the company's reporting layer
+
+Requirements
+- 3+ years of professional experience in business intelligence
+- Bachelor's degree in Business Analytics, Information Systems or a related field
+- Practical experience using DAX
+- Experience working with business stakeholders
+- Working knowledge of KPI dashboards and Microsoft Excel
+- Experience with SQL and Power BI
+- Practical experience using data warehousing
+
+Nice to have
+- Working knowledge of Python and Tableau
+- Ability to turn analysis into clear data storytelling
+- Proficiency in SQL Server
+
+What we offer
+- Flexible working, learning budget and a supportive team
